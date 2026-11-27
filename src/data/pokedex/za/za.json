@@ -3331,7 +3331,8 @@
         "stone": "Garchompite Z",
         "form": "Z",
         "new": true,
-        "types": ["dragon"]
+        "types": ["dragon"],
+        "dlc": true
       }
     ],
     "encounters": [

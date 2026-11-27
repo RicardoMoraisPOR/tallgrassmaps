@@ -63,12 +63,6 @@ export const todoGroups: Array<TodoGroup> = [
     title: 'ZA · Pokémon',
     items: [
       {
-        id: 'za-dex-dlc-megas',
-        priority: 'medium',
-        owner: 'ai',
-        text: 'Add the DLC Mega Evolutions (18 of the 140 DLC entries have one)',
-      },
-      {
         id: 'za-dex-forms',
         priority: 'low',
         owner: 'ai',
@@ -219,7 +213,6 @@ export const todoGroups: Array<TodoGroup> = [
 ];
 
 export const nextUpOrder: Array<string> = [
-  'za-dex-dlc-megas',
   'za-map-markers',
   'za-map-layers',
   'za-tests',
