@@ -1,8 +1,15 @@
-import { Gamepad2 } from 'lucide-react';
+import { Gamepad2, Layers } from 'lucide-react';
 import { AnimatePresence, m } from 'motion/react';
 import { useNavigate } from 'react-router';
 
+import {
+  markerLayerOptions,
+  type ZoneMarker,
+} from '@/components/map/seamless/markerLayers';
+import { useZoneLayers } from '@/components/map/seamless/useZoneLayers';
 import { SeamlessMap } from '@/components/map/SeamlessMap';
+import { getLocation } from '@/data/maps';
+import { trainersFor } from '@/data/trainers';
 import { useGameRoute } from '@/hooks/useGameRoute';
 import { useMediaQuery } from '@/hooks/useMediaQuery';
 import { DESKTOP_QUERY } from '@/lib/breakpoints';
@@ -12,6 +19,7 @@ import { NotFoundPage } from '@/pages/NotFound/NotFoundPage';
 import { AsideCard, GameAside } from '../GameAside';
 import { Pokedex } from '../Pokedex/Pokedex';
 import { GameInfoCard } from '../Region/GameInfoCard';
+import { LayersCard } from './LayersCard';
 import { ZonePanel } from './ZonePanel';
 
 const ASIDE_INSET = 392;
@@ -20,15 +28,54 @@ const OFFSCREEN = { x: '115%', opacity: 0 };
 const ENTER = { duration: 0.35, ease: easeOutSoft };
 const EXIT = { duration: 0.25, ease: easeOutSoft };
 
+type GameRoute = NonNullable<ReturnType<typeof useGameRoute>>;
+
 export const SeamlessMapPage = () => {
   const route = useGameRoute();
+
+  return route?.trail ? (
+    <SeamlessMapView route={route} trail={route.trail} />
+  ) : (
+    <NotFoundPage />
+  );
+};
+
+const SeamlessMapView = ({
+  route,
+  trail,
+}: {
+  route: GameRoute;
+  trail: NonNullable<GameRoute['trail']>;
+}) => {
   const navigate = useNavigate();
   const desktop = useMediaQuery(DESKTOP_QUERY);
-
-  if (!route?.trail) return <NotFoundPage />;
-
-  const { game, region, href, trail } = route;
+  const { game, region, href } = route;
   const zone = trail[0];
+  const zoneLayers = useZoneLayers(region, zone?.id);
+  const markers: Array<ZoneMarker> = [
+    ...(trainersFor(region.versionGroup) ?? []).flatMap(
+      ({ name, trainerClass, games, x, y }) =>
+        games.includes(game.id) && x !== undefined && y !== undefined
+          ? [
+              {
+                id: `trainer-${name}-${x}-${y}`,
+                layer: 'trainers' as const,
+                x,
+                y,
+                label: `${trainerClass} ${name}`,
+              },
+            ]
+          : [],
+    ),
+  ];
+  const countOf = (layer: ZoneMarker['layer']) =>
+    markers.filter((marker) => marker.layer === layer).length;
+  const layerOptions = markerLayerOptions({
+    doors: getLocation(region, zone?.id ?? '')?.doors?.length ?? 0,
+    trainers: countOf('trainers'),
+    items: countOf('items'),
+    people: countOf('people'),
+  });
 
   return (
     <>
@@ -41,11 +88,21 @@ export const SeamlessMapPage = () => {
               onSelect={(target) => navigate(href(target))}
               rightInset={desktop ? ASIDE_INSET : 0}
               zoomPosition="bottomleft"
+              markers={markers}
+              activeLayer={zoneLayers.active}
               className="size-full"
             />
           </div>
         </div>
         <GameAside>
+          <AsideCard icon={Layers} label="Layers" defaultOpen>
+            <LayersCard
+              zoneLayers={zoneLayers.layers}
+              activeZoneLayer={zoneLayers.active}
+              onZoneLayerChange={zoneLayers.choose}
+              markers={layerOptions}
+            />
+          </AsideCard>
           <AnimatePresence mode="wait" initial={false}>
             <m.div
               key={zone ? 'zone' : 'overview'}

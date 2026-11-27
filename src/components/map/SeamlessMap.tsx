@@ -5,6 +5,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 
 import { getLocation, type Region } from '@/data/maps';
 import { cn } from '@/lib/utils';
+import { useSettingsStore } from '@/stores/settings';
 
 import { toGlZoom, toLngLat } from './gl/glCoordinates';
 import { GlFloorImages } from './gl/GlFloorImages';
@@ -13,11 +14,16 @@ import './gl/glWorker';
 import { GlZoomControls } from './gl/GlZoomControls';
 import type { ZoomPosition } from './MapZoomControls';
 import { DoorMarkers } from './seamless/DoorMarkers';
+import {
+  isMarkerLayerVisible,
+  type MarkerLayerId,
+  type ZoneMarker,
+} from './seamless/markerLayers';
+import { MarkerPins } from './seamless/MarkerPins';
 import { ZoneCamera } from './seamless/ZoneCamera';
 import { focusRect, type Zone } from './seamless/zoneGeometry';
 import { ZoneShapes } from './seamless/ZoneShapes';
-import { zoneLayerOf, zoneLayersOf } from './zoneLayers';
-import { ZoneLayerToggle } from './ZoneLayerToggle';
+import { zoneLayerOf } from './zoneLayers';
 
 const MAX_ZOOM = 3;
 const TOOLTIP_GAP = 14;
@@ -28,6 +34,8 @@ type SeamlessMapProps = {
   onSelect: (target: string) => void;
   rightInset?: number;
   zoomPosition?: ZoomPosition;
+  markers?: Array<ZoneMarker>;
+  activeLayer?: string;
   className?: string;
 };
 
@@ -37,6 +45,8 @@ export const SeamlessMap = ({
   onSelect,
   rightInset = 0,
   zoomPosition,
+  markers = [],
+  activeLayer,
   className,
 }: SeamlessMapProps) => {
   const container = useRef<HTMLDivElement>(null);
@@ -44,7 +54,7 @@ export const SeamlessMap = ({
   const [crispZoom, setCrispZoom] = useState<number>();
   const [hover, setHover] = useState<{ name: string; x: number; y: number }>();
   const [seen, setSeen] = useState(selected);
-  const [chosenLayer, setChosenLayer] = useState<string>();
+  const savedLayers = useSettingsStore((state) => state.mapLayers);
 
   useEffect(() => {
     const element = container.current;
@@ -108,24 +118,12 @@ export const SeamlessMap = ({
     [region],
   );
   const current = zones.find((zone) => zone.target === selected);
-  const layers = useMemo(
-    () =>
-      zoneLayersOf(
-        region,
-        zones.map((zone) => zone.target),
-      ),
-    [region, zones],
-  );
 
   if (seen !== selected) {
     setSeen(selected);
     setHover(undefined);
-
-    if (current?.layer) setChosenLayer(current.layer);
   }
 
-  const activeLayer =
-    chosenLayer ?? (layers.find(({ count }) => count > 0) ?? layers[0])?.id;
   const visibleZones = useMemo(
     () =>
       zones.filter(
@@ -138,6 +136,9 @@ export const SeamlessMap = ({
     () => getLocation(region, selected ?? '')?.doors ?? [],
     [region, selected],
   );
+
+  const isShown = (id: MarkerLayerId) => isMarkerLayerVisible(savedLayers, id);
+  const shownMarkers = markers.filter((marker) => isShown(marker.layer));
 
   return (
     <div
@@ -164,7 +165,8 @@ export const SeamlessMap = ({
             onSelect={onSelect}
             onHover={setHover}
           />
-          <DoorMarkers map={map} doors={doors} />
+          <DoorMarkers map={map} doors={isShown('doors') ? doors : []} />
+          <MarkerPins map={map} markers={shownMarkers} />
           <GlZoomControls
             map={map}
             width={region.width}
@@ -184,13 +186,6 @@ export const SeamlessMap = ({
         >
           <ZoneName name={hover.name} />
         </div>
-      )}
-      {layers.length > 1 && (
-        <ZoneLayerToggle
-          layers={layers}
-          active={activeLayer}
-          onChange={setChosenLayer}
-        />
       )}
     </div>
   );

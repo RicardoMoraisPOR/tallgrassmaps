@@ -28,18 +28,6 @@ export const todoGroups: Array<TodoGroup> = [
         text: 'Add buildings and landmarks as places (Pokémon Centers, shops, restaurants and so on): the Buildings group exists but has no locations',
       },
       {
-        id: 'za-map-markers',
-        priority: 'high',
-        owner: 'ai',
-        text: 'Render markers on the seamless map: items, trainers and people cannot be placed yet, only wild zone doors',
-      },
-      {
-        id: 'za-map-layers',
-        priority: 'medium',
-        owner: 'ai',
-        text: 'Give ZA its own map layers panel, with the layers that apply to Lumiose',
-      },
-      {
         id: 'za-map-art',
         priority: 'low',
         owner: 'human',
@@ -213,8 +201,6 @@ export const todoGroups: Array<TodoGroup> = [
 ];
 
 export const nextUpOrder: Array<string> = [
-  'za-map-markers',
-  'za-map-layers',
   'za-tests',
   'za-items-details',
   'za-items-pickups',

@@ -188,6 +188,7 @@ type AsideCardProps = {
   grow?: boolean;
   to?: string;
   drawer?: boolean;
+  defaultOpen?: boolean;
   onMobileOpen?: () => void;
   className?: string;
   children: ReactNode;
@@ -199,13 +200,15 @@ export const AsideCard = ({
   grow = false,
   to,
   drawer = false,
+  defaultOpen,
   onMobileOpen,
   className,
   children,
 }: AsideCardProps) => {
   const { modal, isOpen, close, register } = useContext(AsideContext);
   const animations = useSettingsStore((state) => state.animations);
-  const open = isOpen(label, drawer ? false : undefined);
+  const startOpen = drawer ? false : defaultOpen && !modal ? true : undefined;
+  const open = isOpen(label, startOpen);
 
   useEffect(
     () =>
@@ -214,11 +217,11 @@ export const AsideCard = ({
         label,
         icon,
         to,
-        defaultOpen: drawer ? false : undefined,
+        defaultOpen: startOpen,
         drawer,
         onMobileOpen,
       }),
-    [register, label, icon, to, drawer, onMobileOpen],
+    [register, label, icon, to, drawer, startOpen, onMobileOpen],
   );
 
   if (to || (modal && onMobileOpen)) return null;
