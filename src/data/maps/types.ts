@@ -31,6 +31,7 @@ export type Direction = 'north' | 'south' | 'east' | 'west';
 
 export type Hotspot = Rect & {
   shape?: Array<[number, number]>;
+  parts?: Array<Array<[number, number]>>;
   display?: 'hover' | 'always';
   color?: string;
   target: string;

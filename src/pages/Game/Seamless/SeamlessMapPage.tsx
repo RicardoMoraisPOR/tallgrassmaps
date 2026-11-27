@@ -7,8 +7,8 @@ import {
   type ZoneMarker,
 } from '@/components/map/seamless/markerLayers';
 import { useZoneLayers } from '@/components/map/seamless/useZoneLayers';
+import { doorsOf } from '@/components/map/seamless/zoneDoors';
 import { SeamlessMap } from '@/components/map/SeamlessMap';
-import { getLocation } from '@/data/maps';
 import { trainersFor } from '@/data/trainers';
 import { useGameRoute } from '@/hooks/useGameRoute';
 import { useMediaQuery } from '@/hooks/useMediaQuery';
@@ -70,12 +70,15 @@ const SeamlessMapView = ({
   ];
   const countOf = (layer: ZoneMarker['layer']) =>
     markers.filter((marker) => marker.layer === layer).length;
-  const layerOptions = markerLayerOptions({
-    doors: getLocation(region, zone?.id ?? '')?.doors?.length ?? 0,
-    trainers: countOf('trainers'),
-    items: countOf('items'),
-    people: countOf('people'),
-  });
+  const layerOptions = markerLayerOptions(
+    {
+      entrances: doorsOf(region, zone?.id).length,
+      trainers: countOf('trainers'),
+      items: countOf('items'),
+      people: countOf('people'),
+    },
+    zoneLayers.active,
+  );
 
   return (
     <>
@@ -99,7 +102,11 @@ const SeamlessMapView = ({
             <LayersCard
               zoneLayers={zoneLayers.layers}
               activeZoneLayer={zoneLayers.active}
-              onZoneLayerChange={zoneLayers.choose}
+              onZoneLayerChange={(id) => {
+                zoneLayers.choose(id);
+
+                if (zone) navigate(href(''));
+              }}
               markers={layerOptions}
             />
           </AsideCard>

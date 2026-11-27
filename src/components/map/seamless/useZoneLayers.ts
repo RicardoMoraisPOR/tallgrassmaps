@@ -4,17 +4,19 @@ import type { Region } from '@/data/maps';
 
 import { zoneLayerOf, zoneLayersOf } from '../zoneLayers';
 
+export const FULL_LAYER = 'full';
+
 export const useZoneLayers = (region: Region, selected?: string) => {
-  const layers = useMemo(
-    () =>
-      zoneLayersOf(
-        region,
-        region.hotspots.flatMap((hotspot) =>
-          hotspot.shape ? [hotspot.target] : [],
-        ),
-      ),
-    [region],
-  );
+  const layers = useMemo(() => {
+    const targets = region.hotspots.flatMap((hotspot) =>
+      hotspot.shape ? [hotspot.target] : [],
+    );
+
+    return [
+      ...zoneLayersOf(region, targets),
+      { id: FULL_LAYER, label: 'Full', count: targets.length },
+    ];
+  }, [region]);
   const [chosen, setChosen] = useState<string>();
   const [seen, setSeen] = useState(selected);
 
@@ -23,11 +25,13 @@ export const useZoneLayers = (region: Region, selected?: string) => {
 
     const layer = selected ? zoneLayerOf(region, selected) : undefined;
 
-    if (layer) setChosen(layer);
+    if (layer && chosen !== FULL_LAYER) setChosen(layer);
   }
 
   const active =
-    chosen ?? (layers.find(({ count }) => count > 0) ?? layers[0])?.id;
+    chosen ??
+    (selected ? zoneLayerOf(region, selected) : undefined) ??
+    (layers.find(({ count }) => count > 0) ?? layers[0])?.id;
 
   return { layers, active, choose: setChosen };
 };

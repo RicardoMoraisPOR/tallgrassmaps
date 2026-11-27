@@ -16,11 +16,15 @@ import type { ZoomPosition } from './MapZoomControls';
 import { DoorMarkers } from './seamless/DoorMarkers';
 import {
   isMarkerLayerVisible,
+  markerLayerAvailable,
+  markerLayers,
   type MarkerLayerId,
   type ZoneMarker,
 } from './seamless/markerLayers';
 import { MarkerPins } from './seamless/MarkerPins';
+import { FULL_LAYER } from './seamless/useZoneLayers';
 import { ZoneCamera } from './seamless/ZoneCamera';
+import { doorsOf } from './seamless/zoneDoors';
 import { focusRect, type Zone } from './seamless/zoneGeometry';
 import { ZoneShapes } from './seamless/ZoneShapes';
 import { zoneLayerOf } from './zoneLayers';
@@ -124,20 +128,26 @@ export const SeamlessMap = ({
     setHover(undefined);
   }
 
+  const full = activeLayer === FULL_LAYER;
   const visibleZones = useMemo(
     () =>
       zones.filter(
         (zone) =>
-          !zone.layer || zone.layer === activeLayer || zone.target === selected,
+          (!zone.layer ||
+            zone.layer === activeLayer ||
+            zone.target === selected) &&
+          (!full || zone.target === selected),
       ),
-    [zones, activeLayer, selected],
+    [zones, activeLayer, selected, full],
   );
-  const doors = useMemo(
-    () => getLocation(region, selected ?? '')?.doors ?? [],
-    [region, selected],
-  );
+  const doors = useMemo(() => doorsOf(region, selected), [region, selected]);
 
-  const isShown = (id: MarkerLayerId) => isMarkerLayerVisible(savedLayers, id);
+  const isShown = (id: MarkerLayerId) =>
+    isMarkerLayerVisible(savedLayers, id) &&
+    markerLayerAvailable(
+      markerLayers.find((layer) => layer.id === id)!,
+      activeLayer,
+    );
   const shownMarkers = markers.filter((marker) => isShown(marker.layer));
 
   return (
@@ -165,7 +175,7 @@ export const SeamlessMap = ({
             onSelect={onSelect}
             onHover={setHover}
           />
-          <DoorMarkers map={map} doors={isShown('doors') ? doors : []} />
+          <DoorMarkers map={map} doors={isShown('entrances') ? doors : []} />
           <MarkerPins map={map} markers={shownMarkers} />
           <GlZoomControls
             map={map}

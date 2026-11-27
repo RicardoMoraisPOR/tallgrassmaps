@@ -206,12 +206,13 @@ export const ZoneShapes = ({
             dimmed: selected !== undefined && !isSelected,
           },
           geometry: {
-            type: 'Polygon' as const,
+            type: 'MultiPolygon' as const,
             coordinates: [
-              [...zone.hotspot.shape, zone.hotspot.shape[0]].map(([x, y]) =>
-                toLngLat(x, y),
-              ),
-            ],
+              zone.hotspot.shape,
+              ...(zone.hotspot.parts ?? []),
+            ].map((outline) => [
+              [...outline, outline[0]].map(([x, y]) => toLngLat(x, y)),
+            ]),
           },
         };
       }),

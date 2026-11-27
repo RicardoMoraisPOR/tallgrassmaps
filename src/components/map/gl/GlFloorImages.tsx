@@ -15,6 +15,7 @@ const FADE_MS = 150;
 const COLOR_FADE_MS = 200;
 const BASE_ID = 'base';
 const FRAMES_LAYER = 'z-frames';
+const THRESHOLD_MARGIN = 0.05;
 
 type Floor = {
   id: string;
@@ -59,6 +60,9 @@ const floorsOf = (image: MapImage, stack?: FloorStack): Array<Floor> =>
         },
       ];
 
+const thresholdFor = (crispZoom: number) =>
+  BASE_ZOOM + Math.min(crispZoom, 0) - THRESHOLD_MARGIN;
+
 const baseGroup = (id: string) => `floor-${id}`;
 const colorGroup = (id: string) => `floor-color-${id}`;
 
@@ -75,10 +79,10 @@ export const GlFloorImages = ({
   const opacities = useRef(new Map<string, number>());
   const colored = useRef(new Set<string>());
   const generation = useRef(0);
-  const threshold = useRef(BASE_ZOOM + Math.min(crispZoom, 0));
+  const threshold = useRef(thresholdFor(crispZoom));
 
   useEffect(() => {
-    threshold.current = BASE_ZOOM + Math.min(crispZoom, 0);
+    threshold.current = thresholdFor(crispZoom);
   }, [crispZoom]);
 
   const opacityOf = (id: string) =>
