@@ -40,12 +40,6 @@ export const todoGroups: Array<TodoGroup> = [
         text: 'Give ZA its own map layers panel, with the layers that apply to Lumiose',
       },
       {
-        id: 'za-map-outlines',
-        priority: 'high',
-        owner: 'human',
-        text: 'Check the 20 wild zone outlines and their door positions against the game map (traced by hand in the map maker)',
-      },
-      {
         id: 'za-map-art',
         priority: 'low',
         owner: 'human',
@@ -68,12 +62,6 @@ export const todoGroups: Array<TodoGroup> = [
   {
     title: 'ZA · Pokémon',
     items: [
-      {
-        id: 'za-dex-dlc-evolutions',
-        priority: 'medium',
-        owner: 'ai',
-        text: 'Add evolvesFrom for the 140 DLC entries (none have it)',
-      },
       {
         id: 'za-dex-dlc-megas',
         priority: 'medium',
@@ -231,8 +219,6 @@ export const todoGroups: Array<TodoGroup> = [
 ];
 
 export const nextUpOrder: Array<string> = [
-  'za-map-outlines',
-  'za-dex-dlc-evolutions',
   'za-dex-dlc-megas',
   'za-map-markers',
   'za-map-layers',

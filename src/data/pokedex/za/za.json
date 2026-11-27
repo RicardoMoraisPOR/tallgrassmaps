@@ -5819,7 +5819,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 56,
+      "method": "level",
+      "level": 28
+    }
   },
   {
     "id": 235,
@@ -5834,7 +5839,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 57,
+      "method": "other",
+      "note": "after using Rage Fist 20 times"
+    }
   },
   {
     "id": 236,
@@ -5906,7 +5916,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 52,
+      "method": "level",
+      "level": 28
+    }
   },
   {
     "id": 237,
@@ -5927,7 +5942,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 52,
+      "method": "other",
+      "note": "with high friendship"
+    }
   },
   {
     "id": 238,
@@ -5942,7 +5962,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 52,
+      "method": "level",
+      "level": 28
+    }
   },
   {
     "id": 239,
@@ -5993,7 +6018,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 83,
+      "method": "other",
+      "note": "after landing 3 critical hits in one battle"
+    }
   },
   {
     "id": 241,
@@ -6023,7 +6053,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 104,
+      "method": "level",
+      "level": 28
+    }
   },
   {
     "id": 242,
@@ -6044,7 +6079,13 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 104,
+      "method": "level",
+      "level": 28,
+      "note": "at night"
+    }
   },
   {
     "id": 243,
@@ -6074,7 +6115,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 137,
+      "method": "trade",
+      "item": "Up-Grade"
+    }
   },
   {
     "id": 245,
@@ -6089,7 +6135,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 233,
+      "method": "trade",
+      "item": "Dubious Disc"
+    }
   },
   {
     "id": 246,
@@ -6127,7 +6178,12 @@
         "dlc": true,
         "new": true
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 951,
+      "method": "item",
+      "item": "Fire Stone"
+    }
   },
   {
     "id": 248,
@@ -6157,7 +6213,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 957,
+      "method": "level",
+      "level": 24
+    }
   },
   {
     "id": 250,
@@ -6172,7 +6233,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 958,
+      "method": "level",
+      "level": 38
+    }
   },
   {
     "id": 251,
@@ -6225,7 +6291,12 @@
         "dlc": true,
         "new": true
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 969,
+      "method": "level",
+      "level": 35
+    }
   },
   {
     "id": 254,
@@ -6270,7 +6341,13 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 971,
+      "method": "level",
+      "level": 30,
+      "note": "at night"
+    }
   },
   {
     "id": 257,
@@ -6300,7 +6377,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 769,
+      "method": "level",
+      "level": 42
+    }
   },
   {
     "id": 259,
@@ -6413,7 +6495,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 996,
+      "method": "level",
+      "level": 35
+    }
   },
   {
     "id": 266,
@@ -6436,7 +6523,12 @@
         "dlc": true,
         "new": true
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 997,
+      "method": "level",
+      "level": 54
+    }
   },
   {
     "id": 267,
@@ -6474,7 +6566,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 999,
+      "method": "other",
+      "note": "with 999 Gimmighoul Coins"
+    }
   },
   {
     "id": 269,
@@ -6525,7 +6622,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 211,
+      "method": "other",
+      "note": "after using Strong Style Barb Barrage 20 times"
+    }
   },
   {
     "id": 271,
@@ -6555,7 +6657,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 252,
+      "method": "level",
+      "level": 16
+    }
   },
   {
     "id": 273,
@@ -6577,7 +6684,12 @@
         "types": ["grass", "dragon"],
         "dlc": true
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 253,
+      "method": "level",
+      "level": 36
+    }
   },
   {
     "id": 274,
@@ -6607,7 +6719,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 255,
+      "method": "level",
+      "level": 16
+    }
   },
   {
     "id": 276,
@@ -6629,7 +6746,12 @@
         "types": ["fire", "fighting"],
         "dlc": true
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 256,
+      "method": "level",
+      "level": 36
+    }
   },
   {
     "id": 277,
@@ -6659,7 +6781,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 258,
+      "method": "level",
+      "level": 16
+    }
   },
   {
     "id": 279,
@@ -6681,7 +6808,12 @@
         "types": ["water", "ground"],
         "dlc": true
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 259,
+      "method": "level",
+      "level": 36
+    }
   },
   {
     "id": 280,
@@ -6711,7 +6843,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 349,
+      "method": "trade",
+      "item": "Prism Scale"
+    }
   },
   {
     "id": 282,
@@ -6749,7 +6886,12 @@
         "dlc": true,
         "new": true
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 433,
+      "method": "other",
+      "note": "at night with high friendship"
+    }
   },
   {
     "id": 284,
@@ -6794,7 +6936,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 509,
+      "method": "level",
+      "level": 20
+    }
   },
   {
     "id": 287,
@@ -6824,7 +6971,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 517,
+      "method": "item",
+      "item": "Moon Stone"
+    }
   },
   {
     "id": 289,
@@ -6905,7 +7057,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 562,
+      "method": "level",
+      "level": 34
+    }
   },
   {
     "id": 293,
@@ -6920,7 +7077,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 562,
+      "method": "other",
+      "note": "after taking 49 or more damage, then walking under a bridge over the Coulant Waterway"
+    }
   },
   {
     "id": 294,
@@ -6958,7 +7120,12 @@
         "dlc": true,
         "new": true
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 767,
+      "method": "level",
+      "level": 30
+    }
   },
   {
     "id": 296,
@@ -6988,7 +7155,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 827,
+      "method": "level",
+      "level": 18
+    }
   },
   {
     "id": 298,
@@ -7018,7 +7190,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 852,
+      "method": "other",
+      "note": "while knowing Taunt"
+    }
   },
   {
     "id": 300,
@@ -7048,7 +7225,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 123,
+      "method": "item",
+      "item": "Black Augurite"
+    }
   },
   {
     "id": 302,
@@ -7101,7 +7283,12 @@
         "dlc": true,
         "new": true
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 622,
+      "method": "level",
+      "level": 43
+    }
   },
   {
     "id": 305,
@@ -7131,7 +7318,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 821,
+      "method": "level",
+      "level": 18
+    }
   },
   {
     "id": 307,
@@ -7146,7 +7338,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 822,
+      "method": "level",
+      "level": 38
+    }
   },
   {
     "id": 308,
@@ -7176,7 +7373,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 174,
+      "method": "other",
+      "note": "with high friendship"
+    }
   },
   {
     "id": 310,
@@ -7191,7 +7393,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 39,
+      "method": "item",
+      "item": "Moon Stone"
+    }
   },
   {
     "id": 311,
@@ -7221,7 +7428,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 926,
+      "method": "level",
+      "level": 26
+    }
   },
   {
     "id": 313,
@@ -7251,7 +7463,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 396,
+      "method": "level",
+      "level": 14
+    }
   },
   {
     "id": 315,
@@ -7274,7 +7491,12 @@
         "dlc": true,
         "new": true
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 397,
+      "method": "level",
+      "level": 34
+    }
   },
   {
     "id": 316,
@@ -7304,7 +7526,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 325,
+      "method": "level",
+      "level": 32
+    }
   },
   {
     "id": 318,
@@ -7357,7 +7584,12 @@
         "dlc": true,
         "new": true
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 739,
+      "method": "item",
+      "item": "Ice Stone"
+    }
   },
   {
     "id": 321,
@@ -7387,7 +7619,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 932,
+      "method": "level",
+      "level": 24
+    }
   },
   {
     "id": 323,
@@ -7402,7 +7639,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 933,
+      "method": "level",
+      "level": 38
+    }
   },
   {
     "id": 324,
@@ -7432,7 +7674,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 316,
+      "method": "level",
+      "level": 26
+    }
   },
   {
     "id": 326,
@@ -7462,7 +7709,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 41,
+      "method": "level",
+      "level": 22
+    }
   },
   {
     "id": 328,
@@ -7477,7 +7729,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 42,
+      "method": "other",
+      "note": "with high friendship"
+    }
   },
   {
     "id": 329,
@@ -7507,7 +7764,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 935,
+      "method": "item",
+      "item": "Auspicious Armor"
+    }
   },
   {
     "id": 331,
@@ -7522,7 +7784,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 935,
+      "method": "item",
+      "item": "Malicious Armor"
+    }
   },
   {
     "id": 332,
@@ -7552,7 +7819,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 942,
+      "method": "level",
+      "level": 30
+    }
   },
   {
     "id": 334,
@@ -7582,7 +7854,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 848,
+      "method": "level",
+      "level": 30
+    }
   },
   {
     "id": 336,
@@ -7612,7 +7889,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 944,
+      "method": "level",
+      "level": 28
+    }
   },
   {
     "id": 338,
@@ -7672,7 +7954,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 439,
+      "method": "other",
+      "note": "while knowing Mimic"
+    }
   },
   {
     "id": 341,
@@ -7693,7 +7980,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 439,
+      "method": "other",
+      "note": "while knowing Mimic"
+    }
   },
   {
     "id": 342,
@@ -7708,7 +8000,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 122,
+      "method": "level",
+      "level": 42
+    }
   },
   {
     "id": 343,
@@ -7738,7 +8035,12 @@
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
       }
-    ]
+    ],
+    "evolvesFrom": {
+      "number": 590,
+      "method": "level",
+      "level": 39
+    }
   },
   {
     "id": 345,
