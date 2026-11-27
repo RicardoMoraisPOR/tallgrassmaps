@@ -69,12 +69,6 @@ export const todoGroups: Array<TodoGroup> = [
     title: 'ZA · Pokémon',
     items: [
       {
-        id: 'za-dex-obtainable',
-        priority: 'medium',
-        owner: 'human',
-        text: 'Decide whether Mystery Gift Pokémon (Mewtwo, Diancie) count towards obtainable (226 without them, 228 with), then recompute the count from the site data (it was derived from Bulbapedia by hand)',
-      },
-      {
         id: 'za-dex-levels',
         priority: 'high',
         owner: 'ai',
@@ -255,7 +249,6 @@ export const todoGroups: Array<TodoGroup> = [
 ];
 
 export const nextUpOrder: Array<string> = [
-  'za-dex-obtainable',
   'za-dex-levels',
   'za-dex-gifts',
   'za-dex-static',

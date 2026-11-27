@@ -8,7 +8,7 @@ import { priorityRank } from './priorities';
 import { TodoRow } from './TodoRow';
 import { nextUpOrder, todoGroups } from './todos';
 
-type View = 'sections' | 'next';
+type View = 'next' | 'sections';
 
 const allItems = todoGroups.flatMap(({ title, items }) =>
   items.map((item) => ({ ...item, section: title })),
@@ -23,7 +23,7 @@ const nextUp = nextUpOrder.flatMap((id) => {
 });
 
 export const TodoPage = () => {
-  const [view, setView] = useState<View>('sections');
+  const [view, setView] = useState<View>('next');
 
   return (
     <Container
@@ -46,8 +46,8 @@ export const TodoPage = () => {
             if (value) setView(value as View);
           }}
         >
-          <ToggleGroupItem value="sections">By section</ToggleGroupItem>
           <ToggleGroupItem value="next">What&apos;s next</ToggleGroupItem>
+          <ToggleGroupItem value="sections">By section</ToggleGroupItem>
         </ToggleGroup>
       </header>
 

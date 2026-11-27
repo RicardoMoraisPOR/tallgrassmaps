@@ -5,6 +5,7 @@ export type EncounterMethod =
   | 'good-rod'
   | 'super-rod'
   | 'gift'
+  | 'mystery-gift'
   | 'fossil'
   | 'fossil-item'
   | 'static'

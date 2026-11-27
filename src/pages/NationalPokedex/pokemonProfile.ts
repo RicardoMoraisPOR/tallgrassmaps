@@ -119,6 +119,7 @@ const methodGroupByMethod: Record<EncounterMethod, MethodGroup> = {
   'good-rod': 'Fishing',
   'super-rod': 'Fishing',
   gift: 'Gift',
+  'mystery-gift': 'Gift',
   static: 'Static',
   trade: 'Trade',
   fossil: 'Other',

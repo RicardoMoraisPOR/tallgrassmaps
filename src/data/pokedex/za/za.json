@@ -5637,11 +5637,11 @@
     ],
     "encounters": [
       {
-        "method": "static",
+        "method": "mystery-gift",
         "path": null,
         "games": ["legends-za"],
         "levels": [70, 70],
-        "note": "Side Mission EX 1: Shine Bright like a Gemstone (needs a Mystery Gift)",
+        "note": "Side Mission EX 1: Shine Bright like a Gemstone",
         "place": "Magenta Sector 8"
       }
     ]
@@ -5664,11 +5664,11 @@
     ],
     "encounters": [
       {
-        "method": "static",
+        "method": "mystery-gift",
         "path": null,
         "games": ["legends-za"],
         "levels": [70, 70],
-        "note": "Side Mission EX 2: Project M (needs a Mystery Gift)",
+        "note": "Side Mission EX 2: Project M",
         "place": "Lysandre Labs"
       }
     ]

@@ -11,6 +11,7 @@ const methodLabels: Record<EncounterMethod, string> = {
   'good-rod': 'Good Rod',
   'super-rod': 'Super Rod',
   gift: 'Gift',
+  'mystery-gift': 'Mystery Gift',
   fossil: 'Revived fossil',
   'fossil-item': 'Fossil',
   static: 'One-time encounter',

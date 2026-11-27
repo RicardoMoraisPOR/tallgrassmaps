@@ -14,6 +14,7 @@ const LISTED: Array<EncounterMethod> = [
   'super-rod',
   'static',
   'gift',
+  'mystery-gift',
   'fossil',
   'fossil-item',
   'trade',

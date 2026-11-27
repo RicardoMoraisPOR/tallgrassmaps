@@ -130,8 +130,8 @@ export const games: Array<Game> = [
       pixelated: false,
       extension: 'webp',
     },
-    obtainableWithoutTrading: 226,
-    obtainableExcluding: 'DLC or trading',
+    obtainableWithoutTrading: 227,
+    obtainableExcluding: 'DLC, Mystery Gift or trading',
     colors: ['oklch(0.7 0.14 150)'],
   },
 ];

@@ -3,6 +3,7 @@ import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 
+import { getGame } from './games';
 import { rbyItems } from './items/rby';
 import { getRegion } from './maps';
 import { rbyNpcs } from './npcs/rby';
@@ -34,6 +35,34 @@ describe('RBY pokedex size', () => {
     const species = new Set(rbyPokedex.map((entry) => entry.id));
 
     expect(getRegion('kanto-rby')?.pokedexSize).toBe(species.size);
+  });
+});
+
+describe('Legends Z-A obtainable count', () => {
+  it('matches the species with a source other than trading or Mystery Gift', () => {
+    const base = zaPokedex.filter((entry) => entry.id <= 232);
+    const forms = new Map<number, Array<(typeof base)[number]>>();
+
+    base.forEach((entry) =>
+      forms.set(entry.number, [...(forms.get(entry.number) ?? []), entry]),
+    );
+    const obtainable = (number: number): boolean =>
+      forms
+        .get(number)
+        ?.some(
+          (entry) =>
+            entry.encounters.some(
+              (encounter) =>
+                encounter.method !== 'trade' &&
+                encounter.method !== 'mystery-gift',
+            ) ||
+            (entry.evolvesFrom &&
+              entry.evolvesFrom.method !== 'trade' &&
+              obtainable(entry.evolvesFrom.number)),
+        ) ?? false;
+    const count = [...forms.keys()].filter(obtainable).length;
+
+    expect(count).toBe(getGame('legends-za')?.obtainableWithoutTrading);
   });
 });
 
