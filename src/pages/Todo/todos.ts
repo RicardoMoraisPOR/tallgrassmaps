@@ -19,7 +19,7 @@ export const todoGroups: Array<TodoGroup> = [
         id: 'za-map-sectors',
         priority: 'medium',
         owner: 'human',
-        text: 'Add the sector zones as places: the Sector Zones group exists in lumiose-za/index.ts but has no locations',
+        text: 'Add the sector zones as places (the Sector Zones group exists in lumiose-za/index.ts but has no locations), with the level of the Pokémon in each sector: 14 wild encounters (Trubbish, Pansage, Ralts, Goomy and so on) only have sector names and no levels',
       },
       {
         id: 'za-map-buildings',
@@ -68,18 +68,6 @@ export const todoGroups: Array<TodoGroup> = [
   {
     title: 'ZA · Pokémon',
     items: [
-      {
-        id: 'za-dex-levels',
-        priority: 'high',
-        owner: 'ai',
-        text: '121 of the 269 wild encounters have no levels: fill them in or confirm the source has none',
-      },
-      {
-        id: 'za-dex-gifts',
-        priority: 'high',
-        owner: 'ai',
-        text: 'Add a gift method: the starters are recorded as wild walk encounters in zone 20, and gifts like the Mystery Gift Pokémon are missing',
-      },
       {
         id: 'za-dex-static',
         priority: 'medium',
@@ -249,8 +237,6 @@ export const todoGroups: Array<TodoGroup> = [
 ];
 
 export const nextUpOrder: Array<string> = [
-  'za-dex-levels',
-  'za-dex-gifts',
   'za-dex-static',
   'za-map-outlines',
   'za-dex-dlc-evolutions',

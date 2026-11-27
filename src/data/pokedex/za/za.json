@@ -13,6 +13,14 @@
           "chance": 5,
           "levels": [66, 67]
         }
+      },
+      {
+        "method": "gift",
+        "path": null,
+        "games": ["legends-za"],
+        "levels": [5, 5],
+        "note": "Starter choice with Tepig and Totodile, after the Pancham steals your bag",
+        "place": "Lumiose City"
       }
     ]
   },
@@ -59,6 +67,14 @@
           "chance": 5,
           "levels": [66, 67]
         }
+      },
+      {
+        "method": "gift",
+        "path": null,
+        "games": ["legends-za"],
+        "levels": [5, 5],
+        "note": "Starter choice with Chikorita and Totodile, after the Pancham steals your bag",
+        "place": "Lumiose City"
       }
     ]
   },
@@ -105,6 +121,14 @@
           "chance": 5,
           "levels": [66, 67]
         }
+      },
+      {
+        "method": "gift",
+        "path": null,
+        "games": ["legends-za"],
+        "levels": [5, 5],
+        "note": "Starter choice with Chikorita and Tepig, after the Pancham steals your bag",
+        "place": "Lumiose City"
       }
     ]
   },
@@ -344,6 +368,14 @@
           "chance": 5,
           "levels": [21, 22]
         }
+      },
+      {
+        "method": "gift",
+        "path": null,
+        "games": ["legends-za"],
+        "levels": [9, 9],
+        "note": "Side Mission 21, after finding the 12 Spewpa",
+        "place": "Lumiose Museum"
       }
     ],
     "evolvesFrom": {
@@ -1062,6 +1094,14 @@
           "chance": 5,
           "levels": [32, 34]
         }
+      },
+      {
+        "method": "gift",
+        "path": null,
+        "games": ["legends-za"],
+        "levels": [72, 72],
+        "note": "Eternal Flower Floette, after the story and 15 Infinite Royale battles. Comes with the Floettite",
+        "place": "Quasartico Inc."
       }
     ],
     "evolvesFrom": {
@@ -3434,6 +3474,14 @@
         },
         "chance": [3, 3],
         "note": "Center of the zone"
+      },
+      {
+        "method": "gift",
+        "path": null,
+        "games": ["legends-za"],
+        "levels": [30, 30],
+        "note": "Joins you after you defeat the Rogue Mega Absol",
+        "place": "Lumiose City"
       }
     ]
   },
@@ -3496,6 +3544,14 @@
         },
         "chance": [3, 3],
         "note": "Center of the zone"
+      },
+      {
+        "method": "gift",
+        "path": null,
+        "games": ["legends-za"],
+        "levels": [50, 50],
+        "note": "After the story and AZ's passing, in a Poké Ball on the table of your room",
+        "place": "Hotel Z"
       }
     ],
     "evolvesFrom": {
@@ -3805,6 +3861,14 @@
           "chance": 5,
           "levels": [65, 66]
         }
+      },
+      {
+        "method": "gift",
+        "path": null,
+        "games": ["legends-za"],
+        "levels": [5, 5],
+        "note": "Side Mission 22, choice with Charmander and Squirtle",
+        "place": "Pokémon Research Lab"
       }
     ]
   },
@@ -3850,6 +3914,14 @@
           "chance": 5,
           "levels": [65, 66]
         }
+      },
+      {
+        "method": "gift",
+        "path": null,
+        "games": ["legends-za"],
+        "levels": [5, 5],
+        "note": "Side Mission 22, choice with Bulbasaur and Squirtle",
+        "place": "Pokémon Research Lab"
       }
     ]
   },
@@ -3901,6 +3973,14 @@
           "chance": 5,
           "levels": [65, 66]
         }
+      },
+      {
+        "method": "gift",
+        "path": null,
+        "games": ["legends-za"],
+        "levels": [5, 5],
+        "note": "Side Mission 22, choice with Bulbasaur and Charmander",
+        "place": "Pokémon Research Lab"
       }
     ]
   },
@@ -5203,6 +5283,14 @@
           "chance": 5,
           "levels": [32, 37]
         }
+      },
+      {
+        "method": "gift",
+        "path": null,
+        "games": ["legends-za"],
+        "levels": [14, 14],
+        "note": "Side Mission 9: A Challenge from Froakie",
+        "place": "Jaune Sector 8"
       }
     ]
   },
@@ -5284,6 +5372,14 @@
           "chance": 5,
           "levels": [32, 37]
         }
+      },
+      {
+        "method": "gift",
+        "path": null,
+        "games": ["legends-za"],
+        "levels": [14, 14],
+        "note": "Side Mission 7: A Feisty Chespin",
+        "place": "Académie Étoile"
       }
     ]
   },
@@ -5366,6 +5462,14 @@
           "chance": 5,
           "levels": [32, 37]
         }
+      },
+      {
+        "method": "gift",
+        "path": null,
+        "games": ["legends-za"],
+        "levels": [14, 14],
+        "note": "Side Mission 8: Get Well, Fennekin",
+        "place": "Magenta Sector 2"
       }
     ]
   },
@@ -6332,6 +6436,14 @@
         "games": ["legends-za"],
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
+      },
+      {
+        "method": "gift",
+        "path": null,
+        "games": ["legends-za"],
+        "levels": [5, 5],
+        "note": "A man offers 413 Gimmighoul Coins to evolve it (Mega Dimension DLC)",
+        "place": "Rouge Sector 1"
       }
     ]
   },
@@ -7799,6 +7911,14 @@
         "games": ["legends-za"],
         "note": "Mega Dimension DLC",
         "place": "Hyperspace Lumiose"
+      },
+      {
+        "method": "gift",
+        "path": null,
+        "games": ["legends-za"],
+        "levels": [80, 80],
+        "note": "A Little Girl gives it after the Meltan evolve (Mega Dimension DLC)",
+        "place": "Hyperspace Lumiose"
       }
     ]
   },
@@ -7925,6 +8045,14 @@
         "path": null,
         "games": ["legends-za"],
         "note": "Mega Dimension DLC",
+        "place": "Hyperspace Lumiose"
+      },
+      {
+        "method": "gift",
+        "path": null,
+        "games": ["legends-za"],
+        "levels": [80, 80],
+        "note": "After defeating Rayquaza and Vinnie's side mission, with 999 Mega Shards (Mega Dimension DLC)",
         "place": "Hyperspace Lumiose"
       }
     ],
