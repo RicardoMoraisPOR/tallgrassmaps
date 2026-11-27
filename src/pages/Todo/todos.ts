@@ -69,12 +69,6 @@ export const todoGroups: Array<TodoGroup> = [
     title: 'ZA · Pokémon',
     items: [
       {
-        id: 'za-dex-static',
-        priority: 'medium',
-        owner: 'ai',
-        text: 'Check the 9 static, 3 fossil and 3 trade encounters against the game, and look for missing ones',
-      },
-      {
         id: 'za-dex-dlc-evolutions',
         priority: 'medium',
         owner: 'ai',
@@ -237,7 +231,6 @@ export const todoGroups: Array<TodoGroup> = [
 ];
 
 export const nextUpOrder: Array<string> = [
-  'za-dex-static',
   'za-map-outlines',
   'za-dex-dlc-evolutions',
   'za-dex-dlc-megas',
